@@ -23,6 +23,31 @@ Business users often depend on data analysts to retrieve information from relati
 - Plotly interactive charts
 - Automated AI evaluation
 
+<!-- DASHBOARD_DEMO_START -->
+## Dashboard Demonstration
+
+The following dashboard-only screenshots were cropped from the live local dashboard verification captures. They demonstrate database-backed answers, conversational context and interactive charts.
+
+### 1. Conversational Business Intelligence
+
+Verified shipped order results: **31,465** total, **14,244** in 2024 and **3,830** in the 2023 follow-up. Each response includes access to result data, generated SQL and execution evidence.
+
+![Live dashboard showing verified answers and follow-up context](docs/screenshots/conversation_demo.webp)
+
+### 2. Monthly Net Revenue Trend
+
+The query returned **38 monthly records** and generated an interactive Plotly line chart. Monetary results are restricted to orders without a currency-rate reference; no exchange-rate conversion is applied.
+
+![Live monthly net revenue line chart and result table](docs/screenshots/monthly_revenue_demo.webp)
+
+### 3. Top Five Products by Units Sold
+
+The live product comparison returned five products, led by AWC Logo Cap (8,311 units). The screenshot records the original ID-labelled chart; the later tested chart logic prefers readable product names when available.
+
+![Live top five products bar chart and product result table](docs/screenshots/top_products_demo.webp)
+
+<!-- DASHBOARD_DEMO_END -->
+
 ## Architecture
 
 Business User -> Streamlit -> FastAPI -> Conversation Service -> LangGraph Agent -> Groq LLM -> SQL Validation -> MySQL -> Verified Results
