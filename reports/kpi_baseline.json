@@ -1,0 +1,355 @@
+{
+  "dataset_period": [
+    {
+      "start_date": "2022-05-30 00:00:00",
+      "end_date": "2025-06-29 00:00:00"
+    }
+  ],
+  "order_status_distribution": [
+    {
+      "status": 5,
+      "order_count": 31465
+    }
+  ],
+  "operational_kpis": [
+    {
+      "total_orders": 31465,
+      "total_customers": 19119,
+      "total_units_sold": "274914"
+    }
+  ],
+  "currency_scope": [
+    {
+      "shipped_orders": 31465,
+      "no_fx_orders": "17489",
+      "fx_orders": "13976"
+    }
+  ],
+  "monetary_kpis": [
+    {
+      "scoped_orders": 17489,
+      "net_revenue": "72418506.32",
+      "average_order_value": "4140.80"
+    }
+  ],
+  "monthly_revenue": [
+    {
+      "month": "2022-05",
+      "net_revenue": "381645.04"
+    },
+    {
+      "month": "2022-06",
+      "net_revenue": "1345820.79"
+    },
+    {
+      "month": "2022-07",
+      "net_revenue": "1101688.73"
+    },
+    {
+      "month": "2022-08",
+      "net_revenue": "770535.81"
+    },
+    {
+      "month": "2022-09",
+      "net_revenue": "2125690.92"
+    },
+    {
+      "month": "2022-10",
+      "net_revenue": "1644339.70"
+    },
+    {
+      "month": "2022-11",
+      "net_revenue": "840096.80"
+    },
+    {
+      "month": "2022-12",
+      "net_revenue": "1872505.54"
+    },
+    {
+      "month": "2023-01",
+      "net_revenue": "1449263.98"
+    },
+    {
+      "month": "2023-02",
+      "net_revenue": "958220.98"
+    },
+    {
+      "month": "2023-03",
+      "net_revenue": "2252759.76"
+    },
+    {
+      "month": "2023-04",
+      "net_revenue": "1186585.86"
+    },
+    {
+      "month": "2023-05",
+      "net_revenue": "1993603.01"
+    },
+    {
+      "month": "2023-06",
+      "net_revenue": "3034799.80"
+    },
+    {
+      "month": "2023-07",
+      "net_revenue": "2398177.46"
+    },
+    {
+      "month": "2023-08",
+      "net_revenue": "1497163.25"
+    },
+    {
+      "month": "2023-09",
+      "net_revenue": "2551925.09"
+    },
+    {
+      "month": "2023-10",
+      "net_revenue": "1716492.31"
+    },
+    {
+      "month": "2023-11",
+      "net_revenue": "1279815.69"
+    },
+    {
+      "month": "2023-12",
+      "net_revenue": "2075384.04"
+    },
+    {
+      "month": "2024-01",
+      "net_revenue": "1263019.32"
+    },
+    {
+      "month": "2024-02",
+      "net_revenue": "1568261.94"
+    },
+    {
+      "month": "2024-03",
+      "net_revenue": "2534954.25"
+    },
+    {
+      "month": "2024-04",
+      "net_revenue": "1666600.71"
+    },
+    {
+      "month": "2024-05",
+      "net_revenue": "2063637.88"
+    },
+    {
+      "month": "2024-06",
+      "net_revenue": "3396460.40"
+    },
+    {
+      "month": "2024-07",
+      "net_revenue": "2972709.24"
+    },
+    {
+      "month": "2024-08",
+      "net_revenue": "2003029.75"
+    },
+    {
+      "month": "2024-09",
+      "net_revenue": "2968205.21"
+    },
+    {
+      "month": "2024-10",
+      "net_revenue": "2672045.20"
+    },
+    {
+      "month": "2024-11",
+      "net_revenue": "2088199.21"
+    },
+    {
+      "month": "2024-12",
+      "net_revenue": "2664887.40"
+    },
+    {
+      "month": "2025-01",
+      "net_revenue": "2435014.29"
+    },
+    {
+      "month": "2025-02",
+      "net_revenue": "2209442.95"
+    },
+    {
+      "month": "2025-03",
+      "net_revenue": "3252289.72"
+    },
+    {
+      "month": "2025-04",
+      "net_revenue": "3086330.00"
+    },
+    {
+      "month": "2025-05",
+      "net_revenue": "1049412.76"
+    },
+    {
+      "month": "2025-06",
+      "net_revenue": "47491.55"
+    }
+  ],
+  "top_products": [
+    {
+      "product_id": 712,
+      "product_name": "AWC Logo Cap",
+      "units_sold": "8311"
+    },
+    {
+      "product_id": 870,
+      "product_name": "Water Bottle - 30 oz.",
+      "units_sold": "6815"
+    },
+    {
+      "product_id": 711,
+      "product_name": "Sport-100 Helmet, Blue",
+      "units_sold": "6743"
+    },
+    {
+      "product_id": 715,
+      "product_name": "Long-Sleeve Logo Jersey, L",
+      "units_sold": "6592"
+    },
+    {
+      "product_id": 708,
+      "product_name": "Sport-100 Helmet, Black",
+      "units_sold": "6532"
+    },
+    {
+      "product_id": 707,
+      "product_name": "Sport-100 Helmet, Red",
+      "units_sold": "6266"
+    },
+    {
+      "product_id": 864,
+      "product_name": "Classic Vest, S",
+      "units_sold": "4247"
+    },
+    {
+      "product_id": 873,
+      "product_name": "Patch Kit/8 Patches",
+      "units_sold": "3865"
+    },
+    {
+      "product_id": 884,
+      "product_name": "Short-Sleeve Classic Jersey, XL",
+      "units_sold": "3864"
+    },
+    {
+      "product_id": 714,
+      "product_name": "Long-Sleeve Logo Jersey, M",
+      "units_sold": "3636"
+    }
+  ],
+  "territory_performance": [
+    {
+      "territory": "Southwest",
+      "total_orders": 6224,
+      "units_sold": "59105"
+    },
+    {
+      "territory": "Canada",
+      "total_orders": 4067,
+      "units_sold": "49381"
+    },
+    {
+      "territory": "Northwest",
+      "total_orders": 4594,
+      "units_sold": "36776"
+    },
+    {
+      "territory": "United Kingdom",
+      "total_orders": 3219,
+      "units_sold": "20099"
+    },
+    {
+      "territory": "France",
+      "total_orders": 2672,
+      "units_sold": "19906"
+    },
+    {
+      "territory": "Northeast",
+      "total_orders": 352,
+      "units_sold": "19843"
+    },
+    {
+      "territory": "Central",
+      "total_orders": 385,
+      "units_sold": "19493"
+    },
+    {
+      "territory": "Southeast",
+      "total_orders": 486,
+      "units_sold": "18875"
+    },
+    {
+      "territory": "Australia",
+      "total_orders": 6843,
+      "units_sold": "18293"
+    },
+    {
+      "territory": "Germany",
+      "total_orders": 2623,
+      "units_sold": "13143"
+    }
+  ],
+  "top_customers_no_fx": [
+    {
+      "customer_id": 29818,
+      "historical_revenue": "877107.19"
+    },
+    {
+      "customer_id": 29715,
+      "historical_revenue": "853849.18"
+    },
+    {
+      "customer_id": 30117,
+      "historical_revenue": "816755.58"
+    },
+    {
+      "customer_id": 29701,
+      "historical_revenue": "746317.53"
+    },
+    {
+      "customer_id": 29617,
+      "historical_revenue": "740985.83"
+    },
+    {
+      "customer_id": 29646,
+      "historical_revenue": "727272.65"
+    },
+    {
+      "customer_id": 29580,
+      "historical_revenue": "724299.64"
+    },
+    {
+      "customer_id": 29827,
+      "historical_revenue": "711864.76"
+    },
+    {
+      "customer_id": 29497,
+      "historical_revenue": "700803.79"
+    },
+    {
+      "customer_id": 29716,
+      "historical_revenue": "693502.49"
+    }
+  ],
+  "subtotal_reconciliation": [
+    {
+      "compared_orders": 31465,
+      "missing_detail_orders": "0",
+      "mismatched_orders": "0",
+      "maximum_difference": "0.000050000000"
+    }
+  ],
+  "historical_cost_coverage": [
+    {
+      "total_lines": 75284,
+      "covered_lines": "75283",
+      "missing_cost_lines": "1",
+      "ambiguous_cost_lines": "0",
+      "cost_coverage_pct": "100.00",
+      "covered_revenue": "72418256.78",
+      "estimated_cost": "65811908.37",
+      "estimated_covered_gross_profit": "6606348.40"
+    }
+  ]
+}

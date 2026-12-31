@@ -1,0 +1,11 @@
+{
+  "test_scenarios_passed": 7,
+  "answer_method": "Deterministic evidence-based rendering",
+  "currency_scope_validation": true,
+  "session_isolation_test": "PASS",
+  "initial_question": "How many shipped sales orders were recorded in 2024?",
+  "initial_result": 14244,
+  "followup_question": "What about 2023?",
+  "resolved_followup": "How many shipped sales orders were recorded in 2023?",
+  "followup_result": 3830
+}

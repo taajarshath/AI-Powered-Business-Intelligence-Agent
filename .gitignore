@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+data/raw/
+data/processed/
+*.log
+.ipynb_checkpoints/
+
+# Local runtime logs and documentation backups
+/logs/

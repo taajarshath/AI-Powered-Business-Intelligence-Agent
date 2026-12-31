@@ -1,0 +1,13 @@
+{
+  "provider": "Groq",
+  "model": "openai/gpt-oss-120b",
+  "authentication": "PASS",
+  "local_tools": 3,
+  "native_tool_calling": "PASS",
+  "selected_tool": "get_table_schema",
+  "tool_arguments": {
+    "table_name": "order_details"
+  },
+  "unauthorized_table_blocked": true,
+  "answer": "The **order_details** table includes the following columns:\n\n- order_id  \n- order_detail_id  \n- quantity  \n- product_id  \n- unit_price  \n- unit_price_discount"
+}

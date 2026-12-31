@@ -1,0 +1,19 @@
+{
+    "phase": 11,
+    "status": "passed",
+    "verified_at": "2026-12-31T03:54:41.678559+00:00",
+    "test_scenarios_passed": 7,
+    "test_scenarios_total": 7,
+    "checks": [
+        "Automatic time-series chart",
+        "Automatic category comparison chart",
+        "Empty and scalar result handling",
+        "Frontend API request contracts",
+        "Controlled backend error handling",
+        "Streamlit dashboard initial rendering",
+        "Dashboard chat and session integration"
+    ],
+    "api_responses": "mocked",
+    "frontend": "Streamlit",
+    "visualization": "Plotly"
+}

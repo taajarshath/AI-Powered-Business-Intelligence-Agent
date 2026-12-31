@@ -1,0 +1,28 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	preflight(preflight)
+	plan_metadata(plan_metadata)
+	generate_query(generate_query)
+	validate_query(validate_query)
+	execute_query(execute_query)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> preflight;
+	execute_query -. &nbsp;stop&nbsp; .-> __end__;
+	execute_query -. &nbsp;retry&nbsp; .-> generate_query;
+	generate_query -. &nbsp;stop&nbsp; .-> __end__;
+	generate_query -. &nbsp;validate&nbsp; .-> validate_query;
+	plan_metadata -. &nbsp;stop&nbsp; .-> __end__;
+	plan_metadata -. &nbsp;generate&nbsp; .-> generate_query;
+	preflight -. &nbsp;stop&nbsp; .-> __end__;
+	preflight -. &nbsp;plan&nbsp; .-> plan_metadata;
+	validate_query -. &nbsp;stop&nbsp; .-> __end__;
+	validate_query -. &nbsp;execute&nbsp; .-> execute_query;
+	validate_query -. &nbsp;retry&nbsp; .-> generate_query;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

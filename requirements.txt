@@ -1,0 +1,16 @@
+﻿langchain
+langgraph
+langchain-groq
+sqlalchemy
+pymysql
+cryptography
+sqlglot
+pandas
+fastapi
+uvicorn
+pydantic
+streamlit
+plotly
+pytest
+python-dotenv
+httpx

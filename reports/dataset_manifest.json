@@ -1,0 +1,98 @@
+{
+  "source_url": "https://github.com/microsoft/sql-server-samples/releases/download/adventureworks/AdventureWorks-oltp-install-script.zip",
+  "archive_sha256": "58962e94ea386ef7cd3d8a08211bfd42a79d9b81bdd68fd4b6b0051de6c5bd42",
+  "tables": {
+    "categories": {
+      "row_count": 4,
+      "sha256": "2b636a0475706fd809e3415b633d65b164983c0b3ee3580f9385ccbd9f0a3a20",
+      "columns": [
+        "category_id",
+        "category_name"
+      ]
+    },
+    "subcategories": {
+      "row_count": 37,
+      "sha256": "21e90d97c65bf76cacbc4aee2d61a1c22764870833289a24f27570603f4de734",
+      "columns": [
+        "subcategory_id",
+        "category_id",
+        "subcategory_name"
+      ]
+    },
+    "products": {
+      "row_count": 504,
+      "sha256": "18f17e847b8ac62d499faf8364c19abd3a843d41b527c7645a6e90f4308c1a4c",
+      "columns": [
+        "product_id",
+        "product_name",
+        "product_number",
+        "subcategory_id",
+        "standard_cost",
+        "list_price"
+      ]
+    },
+    "sales_territories": {
+      "row_count": 10,
+      "sha256": "fe0b6533a7f00c5ea28981080aa9d49508ec9ae7f0a98a3fbe28365a146676dc",
+      "columns": [
+        "territory_id",
+        "territory_name",
+        "country_code",
+        "territory_group"
+      ]
+    },
+    "customers": {
+      "row_count": 19820,
+      "sha256": "2659fbe2d6f262e6484614bc78a00ce8ca99b483c6b7e734dec027c334fed420",
+      "columns": [
+        "customer_id",
+        "territory_id"
+      ]
+    },
+    "sales_orders": {
+      "row_count": 31465,
+      "sha256": "3f0578065ca1f7bf9436ccd2b68536f823a2a2eb7d9f59932c98f1eca6628cc2",
+      "columns": [
+        "order_id",
+        "order_date",
+        "due_date",
+        "ship_date",
+        "status",
+        "online_order_flag",
+        "customer_id",
+        "territory_id",
+        "currency_rate_id",
+        "subtotal",
+        "tax_amount",
+        "freight"
+      ]
+    },
+    "order_details": {
+      "row_count": 121317,
+      "sha256": "74f6fa37ba0b07dcc2510c5fb9dc2e26238de5161e1c3902b2c8c76d3444b8ff",
+      "columns": [
+        "order_id",
+        "order_detail_id",
+        "quantity",
+        "product_id",
+        "unit_price",
+        "unit_price_discount"
+      ]
+    },
+    "product_cost_history": {
+      "row_count": 395,
+      "sha256": "c7e15c3eca8cb647e38dee111331bc4ee1af920444525773c26848921ba85ae0",
+      "columns": [
+        "product_id",
+        "start_date",
+        "end_date",
+        "standard_cost"
+      ]
+    }
+  },
+  "order_date_range": {
+    "start": "2022-05-30T00:00:00",
+    "end": "2025-06-29T00:00:00"
+  },
+  "total_rows": 173552
+}

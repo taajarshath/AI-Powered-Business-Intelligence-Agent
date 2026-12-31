@@ -1,0 +1,11 @@
+{
+  "valid_queries_passed": 6,
+  "unsafe_queries_blocked": 14,
+  "row_limit": 200,
+  "server_timeout_ms": 5000,
+  "question": "How many shipped sales orders are recorded?",
+  "generated_sql": "SELECT COUNT(DISTINCT order_id) AS shipped_orders\nFROM sales_orders\nWHERE status = 5;",
+  "expected_result": 31465,
+  "actual_result": 31465,
+  "execution_time_ms": 32.81
+}

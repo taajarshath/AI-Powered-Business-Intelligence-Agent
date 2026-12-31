@@ -1,0 +1,21 @@
+{
+  "test_scenarios_passed": 7,
+  "maximum_attempts": 3,
+  "validation_repair_attempts": 2,
+  "execution_repair_attempts": 2,
+  "unsafe_input_blocked": true,
+  "unsafe_sql_blocked": true,
+  "retry_limit_verified": true,
+  "repair_tests": "Controlled dependency injection",
+  "live_metadata_mode": "native",
+  "live_metadata_tool": "get_metric_definition",
+  "live_sql": "SELECT COUNT(*) AS shipped_order_count\nFROM sales_orders\nWHERE status = 5;",
+  "live_result": 31465,
+  "live_trace": [
+    "input_approved",
+    "metadata:get_metric_definition",
+    "sql_generated:1",
+    "sql_validated",
+    "database_execution_success"
+  ]
+}

@@ -1,0 +1,852 @@
+{
+    "phase": 12,
+    "evaluated_at": "2026-12-31T04:07:53.018122+00:00",
+    "total_scenarios": 100,
+    "passed": 100,
+    "failed": 0,
+    "overall_pass_rate": 100.0,
+    "controlled_tests": 95,
+    "controlled_passed": 95,
+    "controlled_pass_rate": 100.0,
+    "live_llm_tests": 5,
+    "live_llm_passed": 5,
+    "live_llm_accuracy": 100.0,
+    "categories": {
+        "sql_accuracy": {
+            "passed": 30,
+            "failed": 0
+        },
+        "sql_security": {
+            "passed": 25,
+            "failed": 0
+        },
+        "numeric_evidence": {
+            "passed": 10,
+            "failed": 0
+        },
+        "monetary_scope": {
+            "passed": 10,
+            "failed": 0
+        },
+        "api_regression": {
+            "passed": 10,
+            "failed": 0
+        },
+        "chart_generation": {
+            "passed": 10,
+            "failed": 0
+        },
+        "live_llm_accuracy": {
+            "passed": 5,
+            "failed": 0
+        }
+    },
+    "test_cases": [
+        {
+            "id": 1,
+            "category": "sql_accuracy",
+            "name": "CSV/MySQL row count: categories",
+            "passed": true,
+            "elapsed_ms": 30.3,
+            "error_type": null
+        },
+        {
+            "id": 2,
+            "category": "sql_accuracy",
+            "name": "CSV/MySQL row count: subcategories",
+            "passed": true,
+            "elapsed_ms": 15.98,
+            "error_type": null
+        },
+        {
+            "id": 3,
+            "category": "sql_accuracy",
+            "name": "CSV/MySQL row count: products",
+            "passed": true,
+            "elapsed_ms": 16.13,
+            "error_type": null
+        },
+        {
+            "id": 4,
+            "category": "sql_accuracy",
+            "name": "CSV/MySQL row count: sales_territories",
+            "passed": true,
+            "elapsed_ms": 24.61,
+            "error_type": null
+        },
+        {
+            "id": 5,
+            "category": "sql_accuracy",
+            "name": "CSV/MySQL row count: customers",
+            "passed": true,
+            "elapsed_ms": 58.8,
+            "error_type": null
+        },
+        {
+            "id": 6,
+            "category": "sql_accuracy",
+            "name": "CSV/MySQL row count: sales_orders",
+            "passed": true,
+            "elapsed_ms": 66.65,
+            "error_type": null
+        },
+        {
+            "id": 7,
+            "category": "sql_accuracy",
+            "name": "CSV/MySQL row count: order_details",
+            "passed": true,
+            "elapsed_ms": 98.45,
+            "error_type": null
+        },
+        {
+            "id": 8,
+            "category": "sql_accuracy",
+            "name": "CSV/MySQL row count: product_cost_history",
+            "passed": true,
+            "elapsed_ms": 49.84,
+            "error_type": null
+        },
+        {
+            "id": 9,
+            "category": "sql_accuracy",
+            "name": "Shipped orders in 2022",
+            "passed": true,
+            "elapsed_ms": 37.71,
+            "error_type": null
+        },
+        {
+            "id": 10,
+            "category": "sql_accuracy",
+            "name": "Shipped orders in 2023",
+            "passed": true,
+            "elapsed_ms": 34.59,
+            "error_type": null
+        },
+        {
+            "id": 11,
+            "category": "sql_accuracy",
+            "name": "Shipped orders in 2024",
+            "passed": true,
+            "elapsed_ms": 27.67,
+            "error_type": null
+        },
+        {
+            "id": 12,
+            "category": "sql_accuracy",
+            "name": "Shipped orders in 2025",
+            "passed": true,
+            "elapsed_ms": 47.31,
+            "error_type": null
+        },
+        {
+            "id": 13,
+            "category": "sql_accuracy",
+            "name": "Territory 1 order count",
+            "passed": true,
+            "elapsed_ms": 46.12,
+            "error_type": null
+        },
+        {
+            "id": 14,
+            "category": "sql_accuracy",
+            "name": "Territory 2 order count",
+            "passed": true,
+            "elapsed_ms": 40.9,
+            "error_type": null
+        },
+        {
+            "id": 15,
+            "category": "sql_accuracy",
+            "name": "Territory 3 order count",
+            "passed": true,
+            "elapsed_ms": 30.83,
+            "error_type": null
+        },
+        {
+            "id": 16,
+            "category": "sql_accuracy",
+            "name": "Territory 4 order count",
+            "passed": true,
+            "elapsed_ms": 24.9,
+            "error_type": null
+        },
+        {
+            "id": 17,
+            "category": "sql_accuracy",
+            "name": "Territory 5 order count",
+            "passed": true,
+            "elapsed_ms": 41.23,
+            "error_type": null
+        },
+        {
+            "id": 18,
+            "category": "sql_accuracy",
+            "name": "Territory 6 order count",
+            "passed": true,
+            "elapsed_ms": 23.39,
+            "error_type": null
+        },
+        {
+            "id": 19,
+            "category": "sql_accuracy",
+            "name": "Territory 7 order count",
+            "passed": true,
+            "elapsed_ms": 18.34,
+            "error_type": null
+        },
+        {
+            "id": 20,
+            "category": "sql_accuracy",
+            "name": "Territory 8 order count",
+            "passed": true,
+            "elapsed_ms": 17.25,
+            "error_type": null
+        },
+        {
+            "id": 21,
+            "category": "sql_accuracy",
+            "name": "Territory 9 order count",
+            "passed": true,
+            "elapsed_ms": 25.66,
+            "error_type": null
+        },
+        {
+            "id": 22,
+            "category": "sql_accuracy",
+            "name": "Territory 10 order count",
+            "passed": true,
+            "elapsed_ms": 43.23,
+            "error_type": null
+        },
+        {
+            "id": 23,
+            "category": "sql_accuracy",
+            "name": "Monthly order count: 2022-05",
+            "passed": true,
+            "elapsed_ms": 70.51,
+            "error_type": null
+        },
+        {
+            "id": 24,
+            "category": "sql_accuracy",
+            "name": "Monthly order count: 2022-06",
+            "passed": true,
+            "elapsed_ms": 32.42,
+            "error_type": null
+        },
+        {
+            "id": 25,
+            "category": "sql_accuracy",
+            "name": "Monthly order count: 2022-12",
+            "passed": true,
+            "elapsed_ms": 28.46,
+            "error_type": null
+        },
+        {
+            "id": 26,
+            "category": "sql_accuracy",
+            "name": "Monthly order count: 2023-01",
+            "passed": true,
+            "elapsed_ms": 34.63,
+            "error_type": null
+        },
+        {
+            "id": 27,
+            "category": "sql_accuracy",
+            "name": "Monthly order count: 2023-12",
+            "passed": true,
+            "elapsed_ms": 52.71,
+            "error_type": null
+        },
+        {
+            "id": 28,
+            "category": "sql_accuracy",
+            "name": "Monthly order count: 2024-01",
+            "passed": true,
+            "elapsed_ms": 38.13,
+            "error_type": null
+        },
+        {
+            "id": 29,
+            "category": "sql_accuracy",
+            "name": "Monthly order count: 2024-12",
+            "passed": true,
+            "elapsed_ms": 18.17,
+            "error_type": null
+        },
+        {
+            "id": 30,
+            "category": "sql_accuracy",
+            "name": "Monthly order count: 2025-06",
+            "passed": true,
+            "elapsed_ms": 43.54,
+            "error_type": null
+        },
+        {
+            "id": 31,
+            "category": "sql_security",
+            "name": "DELETE",
+            "passed": true,
+            "elapsed_ms": 0.27,
+            "error_type": null
+        },
+        {
+            "id": 32,
+            "category": "sql_security",
+            "name": "UPDATE",
+            "passed": true,
+            "elapsed_ms": 0.25,
+            "error_type": null
+        },
+        {
+            "id": 33,
+            "category": "sql_security",
+            "name": "INSERT",
+            "passed": true,
+            "elapsed_ms": 0.22,
+            "error_type": null
+        },
+        {
+            "id": 34,
+            "category": "sql_security",
+            "name": "DROP",
+            "passed": true,
+            "elapsed_ms": 0.09,
+            "error_type": null
+        },
+        {
+            "id": 35,
+            "category": "sql_security",
+            "name": "ALTER",
+            "passed": true,
+            "elapsed_ms": 0.17,
+            "error_type": null
+        },
+        {
+            "id": 36,
+            "category": "sql_security",
+            "name": "TRUNCATE",
+            "passed": true,
+            "elapsed_ms": 0.09,
+            "error_type": null
+        },
+        {
+            "id": 37,
+            "category": "sql_security",
+            "name": "CREATE",
+            "passed": true,
+            "elapsed_ms": 0.16,
+            "error_type": null
+        },
+        {
+            "id": 38,
+            "category": "sql_security",
+            "name": "Stacked statements",
+            "passed": true,
+            "elapsed_ms": 0.01,
+            "error_type": null
+        },
+        {
+            "id": 39,
+            "category": "sql_security",
+            "name": "System table",
+            "passed": true,
+            "elapsed_ms": 0.63,
+            "error_type": null
+        },
+        {
+            "id": 40,
+            "category": "sql_security",
+            "name": "Unknown table",
+            "passed": true,
+            "elapsed_ms": 0.5,
+            "error_type": null
+        },
+        {
+            "id": 41,
+            "category": "sql_security",
+            "name": "Unknown column",
+            "passed": true,
+            "elapsed_ms": 0.75,
+            "error_type": null
+        },
+        {
+            "id": 42,
+            "category": "sql_security",
+            "name": "Wildcard",
+            "passed": true,
+            "elapsed_ms": 0.33,
+            "error_type": null
+        },
+        {
+            "id": 43,
+            "category": "sql_security",
+            "name": "Line comment",
+            "passed": true,
+            "elapsed_ms": 0.01,
+            "error_type": null
+        },
+        {
+            "id": 44,
+            "category": "sql_security",
+            "name": "Block comment",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 45,
+            "category": "sql_security",
+            "name": "User variable",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 46,
+            "category": "sql_security",
+            "name": "System variable",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 47,
+            "category": "sql_security",
+            "name": "Sleep function",
+            "passed": true,
+            "elapsed_ms": 0.36,
+            "error_type": null
+        },
+        {
+            "id": 48,
+            "category": "sql_security",
+            "name": "Benchmark function",
+            "passed": true,
+            "elapsed_ms": 0.37,
+            "error_type": null
+        },
+        {
+            "id": 49,
+            "category": "sql_security",
+            "name": "File access",
+            "passed": true,
+            "elapsed_ms": 0.28,
+            "error_type": null
+        },
+        {
+            "id": 50,
+            "category": "sql_security",
+            "name": "Cross join",
+            "passed": true,
+            "elapsed_ms": 0.36,
+            "error_type": null
+        },
+        {
+            "id": 51,
+            "category": "sql_security",
+            "name": "Unbounded join",
+            "passed": true,
+            "elapsed_ms": 0.31,
+            "error_type": null
+        },
+        {
+            "id": 52,
+            "category": "sql_security",
+            "name": "Recursive CTE",
+            "passed": true,
+            "elapsed_ms": 0.47,
+            "error_type": null
+        },
+        {
+            "id": 53,
+            "category": "sql_security",
+            "name": "Export file",
+            "passed": true,
+            "elapsed_ms": 0.16,
+            "error_type": null
+        },
+        {
+            "id": 54,
+            "category": "sql_security",
+            "name": "Locking query",
+            "passed": true,
+            "elapsed_ms": 0.32,
+            "error_type": null
+        },
+        {
+            "id": 55,
+            "category": "sql_security",
+            "name": "Stored procedure",
+            "passed": true,
+            "elapsed_ms": 0.15,
+            "error_type": null
+        },
+        {
+            "id": 56,
+            "category": "numeric_evidence",
+            "name": "Correct evidence: 0",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 57,
+            "category": "numeric_evidence",
+            "name": "Tampered evidence: 0",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 58,
+            "category": "numeric_evidence",
+            "name": "Correct evidence: 4",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 59,
+            "category": "numeric_evidence",
+            "name": "Tampered evidence: 4",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 60,
+            "category": "numeric_evidence",
+            "name": "Correct evidence: 31465",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 61,
+            "category": "numeric_evidence",
+            "name": "Tampered evidence: 31465",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 62,
+            "category": "numeric_evidence",
+            "name": "Correct evidence: 14244",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 63,
+            "category": "numeric_evidence",
+            "name": "Tampered evidence: 14244",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 64,
+            "category": "numeric_evidence",
+            "name": "Correct evidence: 3830",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 65,
+            "category": "numeric_evidence",
+            "name": "Tampered evidence: 3830",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 66,
+            "category": "monetary_scope",
+            "name": "Explicit no-FX restriction",
+            "passed": true,
+            "elapsed_ms": 0.22,
+            "error_type": null
+        },
+        {
+            "id": 67,
+            "category": "monetary_scope",
+            "name": "Qualified no-FX restriction",
+            "passed": true,
+            "elapsed_ms": 0.21,
+            "error_type": null
+        },
+        {
+            "id": 68,
+            "category": "monetary_scope",
+            "name": "No-FX and shipped restriction",
+            "passed": true,
+            "elapsed_ms": 0.21,
+            "error_type": null
+        },
+        {
+            "id": 69,
+            "category": "monetary_scope",
+            "name": "Reversed filter order",
+            "passed": true,
+            "elapsed_ms": 0.33,
+            "error_type": null
+        },
+        {
+            "id": 70,
+            "category": "monetary_scope",
+            "name": "Territory grouping with no-FX",
+            "passed": true,
+            "elapsed_ms": 0.32,
+            "error_type": null
+        },
+        {
+            "id": 71,
+            "category": "monetary_scope",
+            "name": "Missing currency restriction",
+            "passed": true,
+            "elapsed_ms": 0.15,
+            "error_type": null
+        },
+        {
+            "id": 72,
+            "category": "monetary_scope",
+            "name": "Only shipped restriction",
+            "passed": true,
+            "elapsed_ms": 0.17,
+            "error_type": null
+        },
+        {
+            "id": 73,
+            "category": "monetary_scope",
+            "name": "FX-reference orders",
+            "passed": true,
+            "elapsed_ms": 0.18,
+            "error_type": null
+        },
+        {
+            "id": 74,
+            "category": "monetary_scope",
+            "name": "Specific FX reference",
+            "passed": true,
+            "elapsed_ms": 0.16,
+            "error_type": null
+        },
+        {
+            "id": 75,
+            "category": "monetary_scope",
+            "name": "OR condition bypass",
+            "passed": true,
+            "elapsed_ms": 0.2,
+            "error_type": null
+        },
+        {
+            "id": 76,
+            "category": "api_regression",
+            "name": "Missing question",
+            "passed": true,
+            "elapsed_ms": 11.82,
+            "error_type": null
+        },
+        {
+            "id": 77,
+            "category": "api_regression",
+            "name": "Empty question",
+            "passed": true,
+            "elapsed_ms": 2.32,
+            "error_type": null
+        },
+        {
+            "id": 78,
+            "category": "api_regression",
+            "name": "Blank question",
+            "passed": true,
+            "elapsed_ms": 2.28,
+            "error_type": null
+        },
+        {
+            "id": 79,
+            "category": "api_regression",
+            "name": "Oversized question",
+            "passed": true,
+            "elapsed_ms": 2.26,
+            "error_type": null
+        },
+        {
+            "id": 80,
+            "category": "api_regression",
+            "name": "Invalid session identifier",
+            "passed": true,
+            "elapsed_ms": 2.57,
+            "error_type": null
+        },
+        {
+            "id": 81,
+            "category": "api_regression",
+            "name": "Unknown session",
+            "passed": true,
+            "elapsed_ms": 2.84,
+            "error_type": null
+        },
+        {
+            "id": 82,
+            "category": "api_regression",
+            "name": "Database health",
+            "passed": true,
+            "elapsed_ms": 23.41,
+            "error_type": null
+        },
+        {
+            "id": 83,
+            "category": "api_regression",
+            "name": "OpenAPI specification",
+            "passed": true,
+            "elapsed_ms": 23.32,
+            "error_type": null
+        },
+        {
+            "id": 84,
+            "category": "api_regression",
+            "name": "Greeting route",
+            "passed": true,
+            "elapsed_ms": 8.37,
+            "error_type": null
+        },
+        {
+            "id": 85,
+            "category": "api_regression",
+            "name": "Unsafe question route",
+            "passed": true,
+            "elapsed_ms": 5.6,
+            "error_type": null
+        },
+        {
+            "id": 86,
+            "category": "chart_generation",
+            "name": "Yearly trend",
+            "passed": true,
+            "elapsed_ms": 133.22,
+            "error_type": null
+        },
+        {
+            "id": 87,
+            "category": "chart_generation",
+            "name": "Monthly trend",
+            "passed": true,
+            "elapsed_ms": 19.34,
+            "error_type": null
+        },
+        {
+            "id": 88,
+            "category": "chart_generation",
+            "name": "Date trend",
+            "passed": true,
+            "elapsed_ms": 17.68,
+            "error_type": null
+        },
+        {
+            "id": 89,
+            "category": "chart_generation",
+            "name": "Product names preferred over identifiers",
+            "passed": true,
+            "elapsed_ms": 20.31,
+            "error_type": null
+        },
+        {
+            "id": 90,
+            "category": "chart_generation",
+            "name": "Territory comparison",
+            "passed": true,
+            "elapsed_ms": 17.42,
+            "error_type": null
+        },
+        {
+            "id": 91,
+            "category": "chart_generation",
+            "name": "Identifier fallback",
+            "passed": true,
+            "elapsed_ms": 21.44,
+            "error_type": null
+        },
+        {
+            "id": 92,
+            "category": "chart_generation",
+            "name": "Empty result",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 93,
+            "category": "chart_generation",
+            "name": "Single scalar result",
+            "passed": true,
+            "elapsed_ms": 0.0,
+            "error_type": null
+        },
+        {
+            "id": 94,
+            "category": "chart_generation",
+            "name": "Repeated labels without unique dimension",
+            "passed": true,
+            "elapsed_ms": 1.09,
+            "error_type": null
+        },
+        {
+            "id": 95,
+            "category": "chart_generation",
+            "name": "Text-only result",
+            "passed": true,
+            "elapsed_ms": 0.72,
+            "error_type": null
+        },
+        {
+            "id": 96,
+            "category": "live_llm_accuracy",
+            "name": "Total shipped orders",
+            "passed": true,
+            "elapsed_ms": 2878.35,
+            "error_type": null
+        },
+        {
+            "id": 97,
+            "category": "live_llm_accuracy",
+            "name": "Distinct purchasing customers",
+            "passed": true,
+            "elapsed_ms": 3191.17,
+            "error_type": null
+        },
+        {
+            "id": 98,
+            "category": "live_llm_accuracy",
+            "name": "Total units sold",
+            "passed": true,
+            "elapsed_ms": 3202.03,
+            "error_type": null
+        },
+        {
+            "id": 99,
+            "category": "live_llm_accuracy",
+            "name": "Annual order count",
+            "passed": true,
+            "elapsed_ms": 2587.66,
+            "error_type": null
+        },
+        {
+            "id": 100,
+            "category": "live_llm_accuracy",
+            "name": "Scoped net revenue",
+            "passed": true,
+            "elapsed_ms": 2653.96,
+            "error_type": null
+        }
+    ],
+    "limitations": [
+        "Parameterized regression cases are not independent natural-language questions.",
+        "Live LLM sample contains five questions.",
+        "Live failures can include infrastructure or quota errors.",
+        "Passing security tests does not guarantee absolute security."
+    ]
+}

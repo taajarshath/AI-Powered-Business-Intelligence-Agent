@@ -1,0 +1,19 @@
+{
+  "database": "adventureworks_bi",
+  "table_counts": {
+    "categories": 4,
+    "subcategories": 37,
+    "products": 504,
+    "sales_territories": 10,
+    "customers": 19820,
+    "sales_orders": 31465,
+    "order_details": 121317,
+    "product_cost_history": 395
+  },
+  "total_rows": 173552,
+  "read_only_account": "bi_agent_reader",
+  "update_blocked": true,
+  "delete_blocked": true,
+  "order_start": "2022-05-30 00:00:00",
+  "order_end": "2025-06-29 00:00:00"
+}

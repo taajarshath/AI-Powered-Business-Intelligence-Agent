@@ -1,0 +1,32 @@
+{
+    "phase": 10,
+    "status": "passed",
+    "verified_at": "2026-12-31T03:45:12.588284+00:00",
+    "test_scenarios_passed": 10,
+    "test_scenarios_total": 10,
+    "checks": [
+        "Database health endpoint",
+        "Controlled database failure response",
+        "Swagger and OpenAPI documentation",
+        "Request validation: 5/5",
+        "Unknown session protection",
+        "Unsafe question rejected through API",
+        "Direct conversational response",
+        "Internal exception protection",
+        "Live API result matched KPI baseline",
+        "Conversation session reset"
+    ],
+    "live_kpi_result": 31465,
+    "live_answer_verified": true,
+    "live_sql": "SELECT COUNT(*) AS shipped_order_count FROM sales_orders WHERE status = 5 LIMIT 201",
+    "endpoints": [
+        "/",
+        "/health",
+        "/query",
+        "/session/reset",
+        "/docs",
+        "/openapi.json"
+    ],
+    "deployment_scope": "local development",
+    "memory_storage": "in-process"
+}
